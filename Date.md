@@ -1,6 +1,6 @@
 Two feature included.
 * DateUtils (class)
-* Date extension
+* Date (extension)
 
 ## DateUtils
 ```
@@ -22,7 +22,7 @@ public static func strSqlToDate(_ str: String)->Date
 public static func daysInMonth(year: Int, month: Int) -> Int
 ```
 
-## extension
+## Extension
 ```
 // get str date
 func toDateString()->String //yyyy-MM-dd
