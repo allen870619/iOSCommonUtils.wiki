@@ -1,4 +1,4 @@
 Welcome to the iOSCommonUtils wiki!
 
-main page
-* AlertCtrller
+Outline
+* [AlertCtrller](https://github.com/allen870619/iOSCommonUtils/wiki/AlertCtrller)
