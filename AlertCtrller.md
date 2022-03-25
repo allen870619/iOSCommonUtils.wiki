@@ -33,7 +33,7 @@ public static func progressAlert(title: String,
                                      initVal: Float = 0)-> CustomProgressAlert
 // CustomProgressAlert inherits UIAlertController
 ```
-For loading progress indicate.
+For loading progress indication.
 
 Set color, value by using below functions:
 ```
