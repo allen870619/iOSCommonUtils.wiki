@@ -29,6 +29,7 @@ Using Lottie AnimationView for waiting animation.
 public static func progressAlert(title: String,
                                      message: String? = nil,
                                      initVal: Float = 0)-> CustomProgressAlert
+// CustomProgressAlert inherits UIAlertController
 ```
 For loading progress indicate.
 
