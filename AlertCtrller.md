@@ -1,5 +1,3 @@
-# AlertCtrller
-
 Contains three kinds of AlertVC:
 * hintAlert
 * waitingAlert
