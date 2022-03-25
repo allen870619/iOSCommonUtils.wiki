@@ -24,6 +24,8 @@ public static func waitingAlert(title: String,
 ```
 Using Lottie AnimationView for waiting animation.
 
+If animation is nil, it will use default animation.
+
 ## progressAlert
 ```
 public static func progressAlert(title: String,
