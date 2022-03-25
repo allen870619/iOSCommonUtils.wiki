@@ -4,3 +4,4 @@ Outline
 * [AlertCtrller](https://github.com/allen870619/iOSCommonUtils/wiki/AlertCtrller)
 * [Date](https://github.com/allen870619/iOSCommonUtils/wiki/Date)
 * [UIObjects](https://github.com/allen870619/iOSCommonUtils/wiki/UIObjects)
+* [Values (String, Double...etc)](https://github.com/allen870619/iOSCommonUtils/wiki/Values)
