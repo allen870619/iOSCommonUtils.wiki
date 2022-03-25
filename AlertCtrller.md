@@ -4,6 +4,7 @@ Contains three kinds of AlertVC:
 * progressAlert
 
 ## hintAlert
+This is for true/false hint alertVC.
 ```
 public static func hintAlert(title: String,
                                  message: String? = nil,
@@ -12,8 +13,6 @@ public static func hintAlert(title: String,
                                  posText: String? = nil,
                                  posAction: ((UIAlertAction) -> Void)? = nil) -> UIAlertController
 ```
-This is for true/false hint alertVC.
-
 If negText/posText are nil, the selection won't appear.
 
 ## waitingAlert
