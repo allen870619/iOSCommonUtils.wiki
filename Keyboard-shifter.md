@@ -20,6 +20,7 @@ shift = (covered height) + 16 + moreOffset(default 0)
 2. Set target view
 - absolute, safeArea: set when inputView begin edit
 - kbHeight: no need to do anything.
+(optional) Set ScrollView if it's under scrollView
 3.(optional) Set moreOffset (default = 0)
 ```
 \* Recommended to use safeArea or kbHeight instead of absolute
